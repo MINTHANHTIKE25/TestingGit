@@ -1,9 +1,11 @@
 package com.minthanhtike.testinggit.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeContentPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.runtime.Composable
@@ -14,7 +16,12 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 fun TestingOne(modifier: Modifier = Modifier) {
-    Column(modifier = modifier.safeContentPadding()) {
+    Column(
+        modifier = modifier
+            .safeContentPadding()
+            .padding(top = 10.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
         Box(
             modifier = modifier
                 .width(50.dp)
