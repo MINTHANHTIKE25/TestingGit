@@ -43,7 +43,7 @@ fun TestingOne(modifier: Modifier = Modifier) {
                 modifier = modifier
                     .width(50.dp)
                     .height(50.dp)
-                    .background(color = Color.Red)
+                    .background(color = Color.Green)
             )
             Box(
                 modifier = modifier
@@ -57,7 +57,7 @@ fun TestingOne(modifier: Modifier = Modifier) {
                 modifier = modifier
                     .width(50.dp)
                     .height(50.dp)
-                    .background(color = Color.Red)
+                    .background(color = Color.Magenta)
             )
             Box(
                 modifier = modifier
