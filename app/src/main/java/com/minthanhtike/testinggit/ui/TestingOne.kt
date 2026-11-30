@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeContentPadding
@@ -22,30 +23,63 @@ fun TestingOne(modifier: Modifier = Modifier) {
             .padding(top = 10.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        Box(
-            modifier = modifier
-                .width(50.dp)
-                .height(50.dp)
-                .background(color = Color.Red)
-        )
-        Box(
-            modifier = modifier
-                .width(50.dp)
-                .height(50.dp)
-                .background(color = Color.Blue)
-        )
-        Box(
-            modifier = modifier
-                .width(50.dp)
-                .height(50.dp)
-                .background(color = Color.Black)
-        )
-        Box(
-            modifier = modifier
-                .width(50.dp)
-                .height(50.dp)
-                .background(color = Color.Gray)
-        )
+
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Red)
+            )
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Green)
+            )
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Red)
+            )
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Blue)
+            )
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Red)
+            )
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Black)
+            )
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Red)
+            )
+            Box(
+                modifier = modifier
+                    .width(50.dp)
+                    .height(50.dp)
+                    .background(color = Color.Gray)
+            )
+        }
     }
 }
 
